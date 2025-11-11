@@ -1,0 +1,55 @@
+/* Degen Chess - Light Neumorphic Tokens */
+:root {
+  --bg: #F8FAFD;
+  --ink: #0E1116;
+  --muted: #5E6673;
+  --card: #FFFFFFF2;
+  --glass: rgba(255, 255, 255, 0.55);
+  --glass-stroke: rgba(255, 255, 255, 0.65);
+  --accent: #7AE2A7;
+  --accent-2: #8A7CFF;
+  --tiedye-blue: #6BA8FF;
+  --tiedye-purple: #B08CFF;
+  --tiedye-ink: rgba(14, 17, 22, 0.06);
+
+  --shadow-raised: 10px 10px 24px rgba(14, 17, 22, 0.12), -10px -10px 24px rgba(255, 255, 255, 0.55);
+  --shadow-pressed: inset 10px 10px 20px rgba(14, 17, 22, 0.12), inset -10px -10px 20px rgba(255, 255, 255, 0.65);
+  --shadow-soft: 4px 4px 12px rgba(14, 17, 22, 0.12), -4px -4px 12px rgba(255, 255, 255, 0.45);
+  --shadow-inner: inset 4px 4px 10px rgba(14, 17, 22, 0.12), inset -4px -4px 10px rgba(255, 255, 255, 0.5);
+  --glass-shadow: 0 24px 48px rgba(14, 17, 22, 0.18);
+
+  --radius-card: 16px;
+  --radius-control: 10px;
+  --radius-full: 999px;
+
+  --font-body: 'Inter', 'SF Pro Text', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.5rem;
+
+  --leading-tight: 1.15;
+  --leading-base: 1.5;
+  --tracking-tight: -0.01em;
+
+  --ease-card: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-base: 150ms;
+  --duration-slow: 40s;
+
+  --header-height: 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-slow: 0s;
+  }
+}

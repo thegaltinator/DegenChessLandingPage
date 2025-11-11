@@ -1,0 +1,33 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- King -->
+  <g transform="translate(0, 0)">
+    <path d="M8 2L7 4H9L8 2Z" fill="currentColor"/>
+    <path d="M6 4H10L11 6H5L6 4Z" fill="currentColor"/>
+    <path d="M5 6H11V10C11 11.1046 10.1046 12 9 12H7C5.89543 12 5 11.1046 5 10V6Z" fill="currentColor"/>
+    <path d="M4 12H12V13H4V12Z" fill="currentColor"/>
+    <path d="M4 13H12V14H4V13Z" fill="currentColor"/>
+  </g>
+
+  <!-- Queen -->
+  <g transform="translate(12, 0)">
+    <path d="M8 1L7 2L6 1L5 2L4 1V4H12V1L11 2L10 1L9 2L8 1Z" fill="currentColor"/>
+    <path d="M4 4H12V6H4V4Z" fill="currentColor"/>
+    <path d="M3 6H13C13 6 12 10 12 12H4C4 10 3 6 3 6Z" fill="currentColor"/>
+    <path d="M4 12H12V13H4V12Z" fill="currentColor"/>
+    <path d="M5 13H11V14H5V13Z" fill="currentColor"/>
+  </g>
+
+  <!-- Knight -->
+  <g transform="translate(24, 0)">
+    <path d="M12 4L9 2L7 4L5 3L4 5L3 7L2 10L4 12L6 11L8 12L10 11L12 12L14 10L13 7L12 5L11 4L12 4Z" fill="currentColor"/>
+  </g>
+
+  <!-- Pawn -->
+  <g transform="translate(36, 0)">
+    <circle cx="8" cy="3" r="2" fill="currentColor"/>
+    <path d="M6 4H10L11 7C11 7 10 8 8 8C6 8 5 7 5 7L6 4Z" fill="currentColor"/>
+    <path d="M5 7H11V9C11 9.55228 10.5523 10 10 10H6C5.44772 10 5 9.55228 5 9V7Z" fill="currentColor"/>
+    <path d="M4 10H12V11H4V10Z" fill="currentColor"/>
+    <path d="M5 11H11V12H5V11Z" fill="currentColor"/>
+  </g>
+</svg>

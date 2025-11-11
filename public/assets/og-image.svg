@@ -1,0 +1,92 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0E0F13"/>
+
+  <!-- Subtle gradient overlay -->
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="30%" r="40%">
+      <stop offset="0%" style="stop-color:#7AE2A7;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#7AE2A7;stop-opacity:0" />
+    </radialGradient>
+
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4"/>
+      <feOffset dx="0" dy="4" result="offsetblur"/>
+      <feFlood flood-color="#000000" flood-opacity="0.3"/>
+      <feComposite in2="offsetblur" operator="in"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Chess Knight (large) -->
+  <g transform="translate(600, 200)">
+    <path d="M80 40L45 20L35 40L25 30L20 50L15 70L10 100L20 120L30 110L40 120L50 110L60 120L70 100L65 70L60 50L55 40L80 40Z"
+          fill="#7AE2A7"
+          filter="url(#shadow)"
+          transform="scale(2)"/>
+    <path d="M35 40V20M35 40L25 50M35 40L45 50M20 70L10 100M20 70L30 80M60 70L70 100M60 70L50 80"
+          stroke="#0E0F13"
+          stroke-width="1"
+          stroke-linecap="round"
+          transform="scale(2)"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="600" y="400"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+        font-size="72"
+        font-weight="700"
+        fill="#E9ECF1"
+        text-anchor="middle"
+        style="letter-spacing: -0.025em">
+    Degen Chess
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="460"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+        font-size="32"
+        font-weight="500"
+        fill="#7AE2A7"
+        text-anchor="middle"
+        style="letter-spacing: -0.025em">
+    Outplay your friends. Stake SOL.
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="510"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+        font-size="20"
+        font-weight="400"
+        fill="#A8B0BD"
+        text-anchor="middle">
+    Built by chess degens for chess degens
+  </text>
+
+  <!-- URL -->
+  <text x="600" y="580"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif"
+        font-size="18"
+        font-weight="400"
+        fill="#A8B0BD"
+        text-anchor="middle">
+    degenschess.com
+  </text>
+
+  <!-- Corner decoration - small chess pieces -->
+  <g opacity="0.3">
+    <!-- Top left -->
+    <circle cx="80" cy="80" r="6" fill="#7AE2A7"/>
+    <!-- Top right -->
+    <circle cx="1120" cy="80" r="6" fill="#7AE2A7"/>
+    <!-- Bottom left -->
+    <circle cx="80" cy="550" r="6" fill="#7AE2A7"/>
+    <!-- Bottom right -->
+    <circle cx="1120" cy="550" r="6" fill="#7AE2A7"/>
+  </g>
+</svg>
